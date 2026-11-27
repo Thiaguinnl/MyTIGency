@@ -23,6 +23,18 @@
         "--strictPort"
       ],
       "port": 4173
+    },
+    {
+      "name": "estudo-espelhos",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["frankenstein-myt/scripts/serve-mirror.mjs"],
+      "port": 5191
+    },
+    {
+      "name": "estudo-replicas",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "frankenstein-myt", "run", "dev"],
+      "port": 5190
     }
   ]
 }

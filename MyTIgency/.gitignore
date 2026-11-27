@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Estudo de réplicas de agências (repositório próprio, fora deste)
+frankenstein-myt/
